@@ -70,6 +70,7 @@ export const READING_COLLECTIONS: readonly ReadingCollection[] = [
     id: "tratamiento",
     title: "Preguntas sobre el tratamiento",
     slugs: [
+      "como-elegir-un-centro-de-rehabilitacion-confiable",
       "tratamiento-para-el-alcoholismo-sin-seguro-medico",
       "rehab-admissions-process-family-guide",
       "questions-to-ask-treatment-center",

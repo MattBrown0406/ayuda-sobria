@@ -7,3 +7,7 @@
 # November 22 blog article
 - [x] Add the uploaded article with suggested internal links and related reading.
 - [x] Verify the article, byline, and links on desktop and phone.
+
+# November 30 blog article
+- [x] Add the uploaded rehab-center article with suggested internal links and related reading.
+- [x] Verify the article, byline, and links on desktop and phone.
