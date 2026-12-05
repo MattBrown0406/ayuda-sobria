@@ -96,6 +96,7 @@ export const READING_COLLECTIONS: readonly ReadingCollection[] = [
     id: "educacion",
     title: "Educación y primeros pasos",
     slugs: [
+      "tomar-todos-los-fines-de-semana-es-alcoholismo",
       "por-que-un-alcoholico-no-deja-de-tomar",
       "como-saber-si-alguien-usa-drogas-senales",
       "el-alcoholismo-es-una-enfermedad-o-falta-de-voluntad",
