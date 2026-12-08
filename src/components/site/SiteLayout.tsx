@@ -340,9 +340,10 @@ export function CTAStrip() {
       <div className="mx-auto max-w-7xl px-4 pt-8">
         <p className="rounded-lg border border-destructive/30 bg-background p-4 text-sm text-muted-foreground">
           <strong className="text-foreground">¿Hay peligro inmediato o sobredosis?</strong> Llama al
-          911 o al servicio local de emergencias. En Estados Unidos, llama o envía texto al 988
-          (oprime 2 para español) para una crisis suicida o de salud mental. Nuestro coaching y La
-          Sobremesa no sustituyen la atención de emergencia.
+          911 o al servicio local de emergencias. En Estados Unidos, para recibir apoyo en español
+          durante una crisis suicida o de salud mental, llama al 988 y oprime 2, o envía AYUDA por
+          mensaje de texto al 988. Nuestro coaching y La Sobremesa no sustituyen la atención de
+          emergencia.
         </p>
         <p className="mt-2 rounded-lg border border-border bg-background p-4 text-sm text-muted-foreground">
           Ante una sobredosis, llama: en la mayoría de los estados de EE. UU., las leyes del Buen
