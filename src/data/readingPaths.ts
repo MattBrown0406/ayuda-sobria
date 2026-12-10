@@ -37,6 +37,7 @@ export const READING_COLLECTIONS: readonly ReadingCollection[] = [
     id: "hijos-y-pareja",
     title: "Hijos, pareja y vida familiar",
     slugs: [
+      "mi-hijo-fuma-marihuana-todos-los-dias",
       "padres-en-desacuerdo-hijo-consume-drogas",
       "naloxona-narcan-en-casa-si-mi-hijo-usa-drogas",
       "mi-hijo-universitario-toma-o-usa-drogas",
