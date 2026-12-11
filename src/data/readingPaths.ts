@@ -23,6 +23,7 @@ export const READING_COLLECTIONS: readonly ReadingCollection[] = [
     id: "limites",
     title: "Límites y relaciones familiares",
     slugs: [
+      "hijo-de-padre-alcoholico-no-se-decir-que-no",
       "mi-familia-no-respeta-mis-limites-con-un-adicto",
       "como-saber-si-soy-codependiente-senales",
       "como-poner-limites-a-un-alcoholico-sin-sentir-culpa",
