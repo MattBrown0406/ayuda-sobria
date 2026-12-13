@@ -23,6 +23,7 @@ export const READING_COLLECTIONS: readonly ReadingCollection[] = [
     id: "limites",
     title: "Límites y relaciones familiares",
     slugs: [
+      "hija-de-madre-alcoholica",
       "hijo-de-padre-alcoholico-no-se-decir-que-no",
       "mi-familia-no-respeta-mis-limites-con-un-adicto",
       "como-saber-si-soy-codependiente-senales",
@@ -38,7 +39,6 @@ export const READING_COLLECTIONS: readonly ReadingCollection[] = [
     id: "hijos-y-pareja",
     title: "Hijos, pareja y vida familiar",
     slugs: [
-      "hija-de-madre-alcoholica",
       "mi-hijo-fuma-marihuana-todos-los-dias",
       "padres-en-desacuerdo-hijo-consume-drogas",
       "naloxona-narcan-en-casa-si-mi-hijo-usa-drogas",
