@@ -23,6 +23,7 @@ export const READING_COLLECTIONS: readonly ReadingCollection[] = [
     id: "limites",
     title: "Límites y relaciones familiares",
     slugs: [
+      "como-dejar-de-vigilar-a-un-familiar-que-toma",
       "creci-con-un-padre-alcoholico-como-ser-buen-padre",
       "hija-de-madre-alcoholica",
       "hijo-de-padre-alcoholico-no-se-decir-que-no",
