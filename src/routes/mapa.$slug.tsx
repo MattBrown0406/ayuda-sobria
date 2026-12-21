@@ -1,6 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { STEP_MAP } from "@/data/roadmap";
-import { PageHero, CTAStrip, Prose } from "@/components/site/SiteLayout";
+import { PageHero, CTAStrip, EmergencyRouting, Prose } from "@/components/site/SiteLayout";
 
 export const Route = createFileRoute("/mapa/$slug")({
   loader: ({ params }) => {
@@ -29,9 +29,17 @@ export const Route = createFileRoute("/mapa/$slug")({
 
 function StepPage() {
   const { step } = Route.useLoaderData();
+  const showEmergencyFirst = step.slug === "crisis" || step.slug === "relapse";
   return (
     <>
-      <PageHero eyebrow="Etapa" title={step.title} description={step.blurb} />
+      <PageHero eyebrow="Etapa" title={step.title} description={showEmergencyFirst ? undefined : step.blurb}>
+        {showEmergencyFirst && (
+          <>
+            <div className="mt-4"><EmergencyRouting /></div>
+            <p className="mt-4 text-lg text-muted-foreground">{step.blurb}</p>
+          </>
+        )}
+      </PageHero>
       <Prose>
         <h2>Cómo se ve esta etapa desde la familia</h2>
         <p>
@@ -51,7 +59,8 @@ function StepPage() {
             Únete a <Link to="/circulo-familiar">La Sobremesa</Link> del lunes 8:00 PM (PT).
           </li>
           <li>
-            Reserva <Link to="/coaching-familiar">coaching privado</Link> si no puedes esperar.
+            Para orientación familiar no urgente, reserva{" "}
+            <Link to="/coaching-familiar">coaching privado</Link>.
           </li>
           <li>
             Evalúa la <Link to="/intervencion">intervención</Link> si hay rechazo repetido al
@@ -62,7 +71,7 @@ function StepPage() {
           Volver al <Link to="/mapa">mapa completo</Link>.
         </p>
       </Prose>
-      <CTAStrip />
+      <CTAStrip showEmergencyRouting={!showEmergencyFirst} />
     </>
   );
 }
