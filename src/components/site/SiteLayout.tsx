@@ -334,16 +334,27 @@ export function PageHero({
   );
 }
 
-export function CTAStrip() {
+export function EmergencyRouting() {
+  return (
+    <div className="rounded-lg border border-destructive/30 bg-background p-4 text-sm text-foreground">
+      <p>
+        <strong>¿Hay una posible sobredosis o peligro inmediato?</strong> Llama al 911 en EE. UU.
+        o al número local de emergencias. No esperes una cita.
+      </p>
+      <p className="mt-2">
+        En EE. UU., para recibir apoyo en una crisis emocional o suicida sin peligro físico
+        inmediato, llama al 988 y oprime 2, o envía AYUDA por texto al 988. El coaching y La
+        Sobremesa no sustituyen la atención de emergencia.
+      </p>
+    </div>
+  );
+}
+
+export function CTAStrip({ showEmergencyRouting = true }: { showEmergencyRouting?: boolean } = {}) {
   return (
     <section className="border-y border-border bg-primary/5">
       <div className="mx-auto max-w-7xl px-4 pt-8">
-        <p className="rounded-lg border border-destructive/30 bg-background p-4 text-sm text-muted-foreground">
-          <strong className="text-foreground">¿Hay peligro inmediato o sobredosis?</strong> Llama al
-          911 o al servicio local de emergencias. En Estados Unidos, llama o envía texto al 988
-          (oprime 2 para español) para una crisis suicida o de salud mental. Nuestro coaching y La
-          Sobremesa no sustituyen la atención de emergencia.
-        </p>
+        {showEmergencyRouting && <EmergencyRouting />}
         <p className="mt-2 rounded-lg border border-border bg-background p-4 text-sm text-muted-foreground">
           Ante una sobredosis, llama: en la mayoría de los estados de EE. UU., las leyes del Buen
           Samaritano protegen de cargos por posesión de drogas a quien pide ayuda. La naloxona
@@ -377,7 +388,7 @@ export function CTAStrip() {
           className="rounded-xl border-2 border-chart-4/60 bg-card p-5 hover:border-chart-4"
         >
           <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-            Cuando no puedes esperar
+            Para orientación familiar no urgente
           </p>
           <p className="mt-1 text-lg font-semibold">Coaching privado: US$150 (US$125 miembros)</p>
         </Link>
