@@ -70,6 +70,7 @@ export const READING_COLLECTIONS: readonly ReadingCollection[] = [
     id: "apoyo-familiar",
     title: "Apoyo y bienestar de la familia",
     slugs: [
+      "familiar-que-toma-en-ano-nuevo",
       "me-da-verguenza-pedir-ayuda-por-la-adiccion-de-mi-familiar",
       "fe-y-adiccion-rezar-por-un-ser-querido-que-toma",
       "why-families-need-support-even-when-loved-one-refuses-help",
