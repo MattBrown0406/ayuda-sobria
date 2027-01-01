@@ -22,6 +22,7 @@ export type Database = {
           synced_at: string
           tier: string
         }
+        ComputedFields: never
         Insert: {
           email: string
           expires_at?: string | null
@@ -52,6 +53,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           captured_at?: string | null
@@ -111,6 +113,7 @@ export type Database = {
           zoom_registrant_id: string | null
           zoom_registration_status: string
         }
+        ComputedFields: never
         Insert: {
           auto_register?: boolean
           confirmation_email_error?: string | null
@@ -197,6 +200,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           access_ends_at?: string | null
           amount?: number
@@ -238,6 +242,7 @@ export type Database = {
           phone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           first_name?: string | null
@@ -262,6 +267,7 @@ export type Database = {
           hits: number
           window_start: string
         }
+        ComputedFields: never
         Insert: {
           bucket_key: string
           hits?: number
@@ -281,6 +287,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -308,6 +315,7 @@ export type Database = {
           participant_name: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           duration_seconds?: number
@@ -354,6 +362,7 @@ export type Database = {
           last_tick_summary: Json | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cron_secret: string
           id?: number
@@ -389,6 +398,7 @@ export type Database = {
           sent_at: string | null
           sequence_step: number
         }
+        ComputedFields: never
         Insert: {
           claimed_at?: string | null
           created_at?: string
@@ -435,6 +445,7 @@ export type Database = {
           updated_at: string
           zoom_meeting_id: string | null
         }
+        ComputedFields: never
         Insert: {
           claimed_at?: string
           created_at?: string
@@ -481,6 +492,7 @@ export type Database = {
           updated_at: string
           zoom_file_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           download_url?: string | null
@@ -539,6 +551,7 @@ export type Database = {
           zoom_meeting_id: string
           zoom_meeting_uuid: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -604,6 +617,7 @@ export type Database = {
           payload_hash: string
           series_key: string
         }
+        ComputedFields: never
         Insert: {
           claimed_at?: string | null
           completed_at?: string | null
